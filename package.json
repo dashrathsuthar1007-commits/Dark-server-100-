@@ -1,0 +1,12 @@
+{
+  "name": "ghost-chat",
+  "version": "1.0.0",
+  "description": "Incognito-only peer-to-peer chat. Server sirf WebRTC handshake relay karta hai, koi data save nahi hota.",
+  "main": "ghost-chat.js",
+  "scripts": {
+    "start": "node ghost-chat.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
